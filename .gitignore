@@ -20,3 +20,5 @@ __pycache__
 .vscode
 .fleet
 lawnWithQuickstep/release
+hs_err_pid*.log
+replay_pid*.log
